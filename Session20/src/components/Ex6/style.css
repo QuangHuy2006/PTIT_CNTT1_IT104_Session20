@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.window form{
+    border: 1px solid white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: fit-content;
+    padding: 10px;
+}
+
+.window {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.window form button {
+    width: fit-content;
+    align-self: center;
+}
